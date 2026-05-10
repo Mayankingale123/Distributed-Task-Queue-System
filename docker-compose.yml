@@ -34,6 +34,7 @@ services:
       celery -A taskqueue worker
         -Q high,default,low
         --concurrency 2
+        -E
         -l INFO
         --max-tasks-per-child 100
     depends_on:
